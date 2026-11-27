@@ -1,17 +1,49 @@
-# xreamm
+<h1 align="center">xreamm / developer</h1>
 
-Developer building desktop tools and browser experiments.
-Interested in WebAssembly, reverse engineering, and bringing games to the web.
+<p align="center">
+  Desktop tools. WebAssembly. Games in the browser.
+</p>
 
-### Technologies
+<br>
 
-WebAssembly · Python · Rust · C++ · JavaScript · HTML
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=wasm,py,rust,cpp,js,html&theme=dark" alt="WebAssembly, Python, Rust, C++, JavaScript, HTML" />
+</p>
 
-Next on my list: Assembly.
+<p align="center">
+  Next up: Assembly.
+</p>
 
-### Selected projects
+<br>
 
-- [Unpack It Easy](https://github.com/xreamm1/unpack-it-easy) — A Rust desktop workspace for file analysis, extraction, and code recovery.
-- [Undertale Web](https://github.com/xreamm1/undertale-web) — An unofficial browser adaptation using WebAssembly, with touch controls and persistent saves.
-- [Super Meat Boy Web](https://github.com/xreamm1/super-meat-boy-web) — Running Super Meat Boy in the browser through Boxedwine and WebAssembly.
-- [Chess](https://github.com/xreamm1/chess) — Browser chess and Russian checkers with offline play, engine analysis, and online matches.
+<h3 align="center">Things I work on</h3>
+
+<p align="center">
+  <a href="https://github.com/xreamm1/unpack-it-easy"><b>Unpack It Easy</b></a>
+  <br>
+  File analysis and code recovery in a Rust desktop workspace.
+</p>
+
+<p align="center">
+  <a href="https://github.com/xreamm1/undertale-web"><b>Undertale Web</b></a>
+  <br>
+  Undertale in the browser with WebAssembly.
+</p>
+
+<p align="center">
+  <a href="https://github.com/xreamm1/super-meat-boy-web"><b>Super Meat Boy Web</b></a>
+  <br>
+  A Windows game running in your browser through Boxedwine.
+</p>
+
+<p align="center">
+  <a href="https://github.com/xreamm1/chess"><b>Chess</b></a>
+  <br>
+  Chess and Russian checkers. Offline play, online matches, engine analysis.
+</p>
+
+<br>
+
+<p align="center">
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=xreamm1&theme=transparent&show_icons=true&hide_border=true" alt="GitHub statistics" />
+</p>
